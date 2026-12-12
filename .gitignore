@@ -1,0 +1,19 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS, Editor & Local Tooling
+.DS_Store
+.gravitas/
+.vscode/*
+!.vscode/extensions.json
+.idea/
